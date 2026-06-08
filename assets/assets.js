@@ -93,6 +93,7 @@ export const workData = [
         title: 'Quick.AI',
         description: 'Mern Stack Application , Using OpenAI API , AI based search engine , Cloudinary',
         bgImage: '/work-3.png',
+        link:"https://quickbycg-2cgk.vercel.app/",
     },
    
 ]
